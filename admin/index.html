@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Admin Console | root@jcalderon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: { "primary": "#0df259", "cyan-electric": "#00f3ff" },
+                    fontFamily: { "display": ["Space Grotesk", "sans-serif"], "mono": ["Fira Code", "monospace"] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-gray-200 font-display min-h-screen flex flex-col">
+
+    <!-- Topbar -->
+    <header class="border-b border-primary/25 bg-[#070d08] px-6 py-3 flex flex-wrap items-center justify-between gap-4 sticky top-0 z-40">
+        <div class="flex items-center gap-3 font-mono">
+            <span class="material-symbols-outlined text-primary">admin_panel_settings</span>
+            <span class="text-primary font-bold">root@jcalderon:~/admin-console#</span>
+        </div>
+        <div class="flex items-center gap-3 font-mono text-xs">
+            <a href="../" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 border border-gray-700 rounded hover:border-cyan-electric hover:text-cyan-electric">
+                Ver Sitio Público ↗
+            </a>
+            <button id="btn-logout" type="button" class="hidden px-3 py-1.5 border border-red-500/50 text-red-400 rounded hover:bg-red-500/10 cursor-pointer">
+                Cerrar Sesión
+            </button>
+        </div>
+    </header>
+
+    <!-- LOGIN SCREEN -->
+    <main id="login-screen" class="flex-1 flex items-center justify-center p-6">
+        <div class="max-w-md w-full bg-[#0a110c] border border-primary/40 rounded-xl p-8 shadow-2xl">
+            <div class="flex items-center gap-2 text-primary font-mono text-sm mb-2">
+                <span class="material-symbols-outlined">lock</span> AUTENTICACIÓN GITHUB API
+            </div>
+            <h1 class="text-2xl font-bold text-white mb-2">Consola Administradora</h1>
+            <p class="text-sm text-gray-400 mb-6">
+                Ingresa tu <strong>Fine-Grained Personal Access Token</strong> de GitHub (con permiso únicamente en este repo). El token solo vive en la sesión actual de tu navegador.
+            </p>
+            <form id="login-form" class="space-y-4 font-mono text-sm">
+                <div>
+                    <label class="block text-xs text-gray-400 mb-1">Propietario / Usuario GitHub</label>
+                    <input id="cfg-owner" type="text" value="Jkalderon" required class="w-full bg-black border-gray-700 rounded text-white focus:border-primary focus:ring-primary"/>
+                </div>
+                <div>
+                    <label class="block text-xs text-gray-400 mb-1">Repositorio</label>
+                    <input id="cfg-repo" type="text" value="juliocalderon" required class="w-full bg-black border-gray-700 rounded text-white focus:border-primary focus:ring-primary"/>
+                </div>
+                <div>
+                    <label class="block text-xs text-gray-400 mb-1">Personal Access Token (PAT)</label>
+                    <input id="cfg-token" type="password" autocomplete="off" placeholder="github_pat_..." required class="w-full bg-black border-gray-700 rounded text-white focus:border-primary focus:ring-primary"/>
+                </div>
+                <div id="login-error" class="hidden text-xs text-red-400 bg-red-950/40 border border-red-700/50 p-2.5 rounded"></div>
+                <button type="submit" class="w-full py-2.5 bg-primary text-black font-bold rounded hover:opacity-90 cursor-pointer">
+                    Conectar con Repositorio
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- CONSOLE DASHBOARD -->
+    <main id="dashboard-screen" class="hidden flex-1 max-w-[1200px] w-full mx-auto p-6 space-y-6">
+
+        <!-- Barra de Publicación -->
+        <div class="bg-[#0f1912] border border-primary/40 rounded-xl p-4 flex flex-wrap items-center justify-between gap-4">
+            <div class="font-mono text-xs">
+                <span id="status-indicator" class="text-primary">● Conectado a Jkalderon/juliocalderon</span>
+                <p id="status-msg" class="text-gray-400 mt-1">Edita cualquier componente y presiona "Publicar en GitHub".</p>
+            </div>
+            <div class="flex flex-wrap gap-3 font-mono text-xs">
+                <button id="btn-download-json" type="button" class="px-4 py-2 border border-gray-600 text-gray-200 rounded hover:border-cyan-electric hover:text-cyan-electric cursor-pointer">
+                    Descargar JSON Backup
+                </button>
+                <button id="btn-publish" type="button" class="px-5 py-2 bg-primary text-black font-bold rounded hover:opacity-90 flex items-center gap-2 cursor-pointer">
+                    <span class="material-symbols-outlined text-base">cloud_upload</span> Commit & Publicar en GitHub
+                </button>
+            </div>
+        </div>
+
+        <!-- Tabs -->
+        <div class="flex flex-wrap gap-2 border-b border-gray-800 pb-3 font-mono text-xs" id="admin-tabs">
+            <button data-tab="profile" class="tab-btn px-4 py-2 rounded bg-primary text-black font-bold cursor-pointer">1. Perfil & Terminal</button>
+            <button data-tab="projects" class="tab-btn px-4 py-2 rounded bg-[#0a110c] border border-gray-800 text-gray-300 cursor-pointer">2. Proyectos GitHub</button>
+            <button data-tab="academic" class="tab-btn px-4 py-2 rounded bg-[#0a110c] border border-gray-800 text-gray-300 cursor-pointer">3. Material Académico & PDFs</button>
+            <button data-tab="resources" class="tab-btn px-4 py-2 rounded bg-[#0a110c] border border-gray-800 text-gray-300 cursor-pointer">4. Áreas de Recursos</button>
+            <button data-tab="posts" class="tab-btn px-4 py-2 rounded bg-[#0a110c] border border-gray-800 text-gray-300 cursor-pointer">5. Bitácora / Posts</button>
+            <button data-tab="cv" class="tab-btn px-4 py-2 rounded bg-[#0a110c] border border-gray-800 text-gray-300 cursor-pointer">6. Experiencia & Certs</button>
+        </div>
+
+        <!-- Contenedor dinámico del Tab activo -->
+        <section id="tab-content" class="bg-[#0a110c] border border-gray-800 rounded-xl p-6"></section>
+
+    </main>
+
+    <script src="../js/admin.js?v=3"></script>
+</body>
+</html>
