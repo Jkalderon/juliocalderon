@@ -29,8 +29,8 @@
       "color": "primary"
     },
     {
-      "value": "0",
-      "label": "Fraudes digitales desde 2022",
+      "value": "+10",
+      "label": "Proyectos Digitales",
       "color": "cyan"
     },
     {
@@ -39,8 +39,8 @@
       "color": "primary"
     },
     {
-      "value": "+500h",
-      "label": "Formación impartida",
+      "value": "+500",
+      "label": "Horas de Formación impartida",
       "color": "cyan"
     }
   ],
