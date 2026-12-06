@@ -7,10 +7,10 @@
   "profile": {
     "name": "Julio Calderón",
     "fullName": "Julio Alberto Calderón Aguilar",
-    "role": "Jefe de Ciberseguridad, Continuidad del Negocio y Prevención de Fraude",
+    "role": "",
     "headlinePrefix": "Julio Calderón,",
     "headlineSuffix": "haciendo internet más seguro.",
-    "tagline": "> Ciberseguridad, Gestión de Riesgos, Prevención de Fraude e IA Segura,| +25 años en banca",
+    "tagline": "> Ciberseguridad, Continuidad del NEgocio, Gestión de Riesgos, Prevención de Fraude, Gobierno de IA",
     "location": "San Salvador, El Salvador",
     "email": "julio.calderonaguilar@gmail.com",
     "whatsapp": "50378035879",
@@ -69,12 +69,12 @@
   "academic": [
     {
       "id": "acad-1",
-      "title": "Gobernanza de Shadow IA en Entornos Financieros",
-      "type": "Artículo / Guía",
+      "title": "Marco de Gestión de Gobierno y Riesgos de Inteligencia Artificial",
+      "type": "Artículo / Guías",
       "category": "Inteligencia Artificial",
       "year": "2026",
       "summary": "Lineamientos prácticos para identificar, regular y asegurar el uso corporativo de modelos y agentes de IA alineados a ISO 42001.",
-      "url": "#"
+      "url": "./Data/docs/aicm-v1.1-introductory-guidance.pdf"
     },
     {
       "id": "acad-2",
@@ -83,16 +83,16 @@
       "category": "Ciberseguridad",
       "year": "2026",
       "summary": "Guía ejecutiva para llevar la función Govern (GV) del marco NIST 2.0 a comités directivos y gestión de ciberriesgo.",
-      "url": "#"
+      "url": "./Data/docs/the-nist-cybersecurity-framework--csf--2.0-espa-ol.pdf"
     },
     {
       "id": "acad-3",
-      "title": "Prevención de Fraude en Canales Digitales y Motores en Tiempo Real",
-      "type": "Ponencia / Cátedra",
-      "category": "Antifraude",
-      "year": "2025",
-      "summary": "Material basado en experiencia bancaria real reduciendo fraude externo mediante reglas adaptativas y monitoreo transaccional.",
-      "url": "#"
+      "title": "Mejores practicas en Gobernanza de datos",
+      "type": "Framework / Material",
+      "category": "Ciberseguridad, Data Gobernance",
+      "year": "2026",
+      "summary": "Material de apoyo para evaluar o implementar la Gobernanza de datos en entornos empresariales.",
+      "url": "./Data/docs/a-guide-to-data-governance.pdf"
     }
   ],
   "resources": [
@@ -101,7 +101,7 @@
       "title": "Ciberseguridad",
       "icon": "shield_lock",
       "accent": "primary",
-      "description": "Arquitectura defensiva (Blue Team), SIEM/SOC, controles de identidad, acceso condicional y aseguramiento de nube.",
+      "description": "Estandares y marcos de trabajo  para implementar o evaluar arquitectura de Ciberseguridad",
       "items": [
         {
           "name": "NIST Cybersecurity Framework 2.0",
@@ -112,6 +112,11 @@
           "name": "CIS Critical Security Controls",
           "detail": "Controles prioritarios para reducir superficie de ataque.",
           "url": "https://www.cisecurity.org/controls"
+        },
+        {
+          "name": "MAESTRO Framework",
+          "detail": "Framework de seguridad agentica MAestro - Sentinel",
+          "url": "https://maestro-sentinel.com/MAESTROEducation"
         }
       ]
     },
@@ -121,7 +126,33 @@
       "icon": "terminal",
       "accent": "cyan",
       "description": "Evaluación de vulnerabilidades, pentesting previo a salida a producción y validación de productos digitales.",
-      "items": []
+      "items": [
+        {
+          "name": "Censys - Plataforma OSIN",
+          "detail": "plataforma Censys y la gestión de la superficie de ataque",
+          "url": "https://platform.censys.io"
+        },
+        {
+          "name": "Spiderfoot - Plataforma OSINT",
+          "detail": "Plataforma para busqueda OSINT",
+          "url": "https://spiderfoot.tools/"
+        },
+        {
+          "name": "DnsTwist",
+          "detail": "Escaner de dominios Phishing",
+          "url": "https://dnstwist.it/"
+        },
+        {
+          "name": "Virus Total",
+          "detail": "Plataforma para analisis de malware",
+          "url": "https://www.virustotal.com/gui/home/upload"
+        },
+        {
+          "name": "CVE",
+          "detail": "Sitio para consulta de CVE ",
+          "url": "https://www.cve.org/Resources/Media/Archives/OldWebsite/index.html"
+        }
+      ]
     },
     {
       "id": "res-ia",
@@ -139,6 +170,16 @@
           "name": "NIST AI Risk Management Framework",
           "detail": "Marco para gestionar riesgos de sistemas de IA confiables.",
           "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+        },
+        {
+          "name": "TAISE Framework",
+          "detail": "Framework de control TAISE para Aseguramiento de IA",
+          "url": "https://www.taise.guru/"
+        },
+        {
+          "name": "Cloud Security AI Foundation",
+          "detail": "La Cloud Security AI Foundation promueve la seguridad de los ecosistemas autónomos de agentes de IA",
+          "url": "https://dashboard.csai.foundation/"
         }
       ]
     },
@@ -148,13 +189,7 @@
       "icon": "fingerprint",
       "accent": "red",
       "description": "Detección de anomalías transaccionales en tiempo real, prevención de robo de identidad y protección en banca digital.",
-      "items": [
-        {
-          "name": "Estrategia Multicapa Antifraude",
-          "detail": "Correlación de biometría conductual, dispositivo y reglas de negocio.",
-          "url": "https://github.com/Jkalderon"
-        }
-      ]
+      "items": []
     },
     {
       "id": "res-riesgo",
@@ -170,13 +205,7 @@
       "icon": "update",
       "accent": "purple",
       "description": "Resiliencia operacional empresarial: BIA, BCP, DRP y pruebas en sitio alterno bajo ISO 22301 y NRP-24.",
-      "items": [
-        {
-          "name": "Ciclo BIA -> BCP -> DRP",
-          "detail": "Alineación de tiempos de recuperación (RTO/RPO) con procesos críticos.",
-          "url": "https://www.iso.org/standard/75106.html"
-        }
-      ]
+      "items": []
     }
   ],
   "experience": [
