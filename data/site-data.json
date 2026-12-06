@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-06",
     "autoSyncGitHubRepos": true,
     "githubUsername": "Jkalderon"
   },
@@ -9,13 +9,13 @@
     "fullName": "Julio Alberto Calderón Aguilar",
     "role": "Jefe de Ciberseguridad, Continuidad del Negocio y Prevención de Fraude",
     "headlinePrefix": "Julio Calderón,",
-    "headlineSuffix": "blindando ecosistemas digitales",
-    "tagline": "> Estratega en Ciberseguridad, Gestión de Riesgos, Prevención de Fraude e IA Segura | +25 años en banca",
+    "headlineSuffix": "haciendo internet más seguro.",
+    "tagline": "> Ciberseguridad, Gestión de Riesgos, Prevención de Fraude e IA Segura,| +25 años en banca",
     "location": "San Salvador, El Salvador",
     "email": "julio.calderonaguilar@gmail.com",
     "whatsapp": "50378035879",
     "photo": "./Data/JC.webp",
-    "cvUrl": "",
+    "cvUrl": "./Data/docs/cv---julio-calder-n-aguilar-2026.pdf",
     "socials": {
       "linkedin": "https://www.linkedin.com/in/julio-calder%C3%B3n-aguilar-5415b942/",
       "github": "https://github.com/Jkalderon",
@@ -23,10 +23,26 @@
     }
   },
   "kpis": [
-    { "value": "+25", "label": "Años en Banca", "color": "primary" },
-    { "value": "0", "label": "Fraudes digitales desde 2022", "color": "cyan" },
-    { "value": "-60%", "label": "Pérdidas riesgo operativo", "color": "primary" },
-    { "value": "+500h", "label": "Formación impartida", "color": "cyan" }
+    {
+      "value": "+25",
+      "label": "Años en Banca",
+      "color": "primary"
+    },
+    {
+      "value": "0",
+      "label": "Fraudes digitales desde 2022",
+      "color": "cyan"
+    },
+    {
+      "value": "-60%",
+      "label": "Pérdidas riesgo operativo",
+      "color": "primary"
+    },
+    {
+      "value": "+500h",
+      "label": "Formación impartida",
+      "color": "cyan"
+    }
   ],
   "terminal": {
     "title": "user@jcalderon ~/perfil-ejecutivo",
@@ -87,8 +103,16 @@
       "accent": "primary",
       "description": "Arquitectura defensiva (Blue Team), SIEM/SOC, controles de identidad, acceso condicional y aseguramiento de nube.",
       "items": [
-        { "name": "NIST Cybersecurity Framework 2.0", "detail": "Marco de referencia oficial para gobernanza y defensa.", "url": "https://www.nist.gov/cyberframework" },
-        { "name": "CIS Critical Security Controls", "detail": "Controles prioritarios para reducir superficie de ataque.", "url": "https://www.cisecurity.org/controls" }
+        {
+          "name": "NIST Cybersecurity Framework 2.0",
+          "detail": "Marco de referencia oficial para gobernanza y defensa.",
+          "url": "https://www.nist.gov/cyberframework"
+        },
+        {
+          "name": "CIS Critical Security Controls",
+          "detail": "Controles prioritarios para reducir superficie de ataque.",
+          "url": "https://www.cisecurity.org/controls"
+        }
       ]
     },
     {
@@ -97,9 +121,7 @@
       "icon": "terminal",
       "accent": "cyan",
       "description": "Evaluación de vulnerabilidades, pentesting previo a salida a producción y validación de productos digitales.",
-      "items": [
-        { "name": "OWASP Top 10 & ASVS", "detail": "Estándar de verificación de seguridad en aplicaciones web y APIs.", "url": "https://owasp.org/www-project-top-ten/" }
-      ]
+      "items": []
     },
     {
       "id": "res-ia",
@@ -108,8 +130,16 @@
       "accent": "blue",
       "description": "Gobernanza de IA (ISO 42001), evaluación de riesgos en agentes y prevención de fugas de información (Shadow IA).",
       "items": [
-        { "name": "OWASP Top 10 for LLM Applications", "detail": "Riesgos críticos en aplicaciones basadas en modelos de lenguaje.", "url": "https://genai.owasp.org/" },
-        { "name": "NIST AI Risk Management Framework", "detail": "Marco para gestionar riesgos de sistemas de IA confiables.", "url": "https://www.nist.gov/itl/ai-risk-management-framework" }
+        {
+          "name": "OWASP Top 10 for LLM Applications",
+          "detail": "Riesgos críticos en aplicaciones basadas en modelos de lenguaje.",
+          "url": "https://genai.owasp.org/"
+        },
+        {
+          "name": "NIST AI Risk Management Framework",
+          "detail": "Marco para gestionar riesgos de sistemas de IA confiables.",
+          "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+        }
       ]
     },
     {
@@ -119,7 +149,11 @@
       "accent": "red",
       "description": "Detección de anomalías transaccionales en tiempo real, prevención de robo de identidad y protección en banca digital.",
       "items": [
-        { "name": "Estrategia Multicapa Antifraude", "detail": "Correlación de biometría conductual, dispositivo y reglas de negocio.", "url": "https://github.com/Jkalderon" }
+        {
+          "name": "Estrategia Multicapa Antifraude",
+          "detail": "Correlación de biometría conductual, dispositivo y reglas de negocio.",
+          "url": "https://github.com/Jkalderon"
+        }
       ]
     },
     {
@@ -128,9 +162,7 @@
       "icon": "warning",
       "accent": "yellow",
       "description": "Evaluación y mitigación de fallos en procesos, personas y tecnología bajo ISO 31000, COSO y KRI.",
-      "items": [
-        { "name": "Indicadores Clave de Riesgo (KRI)", "detail": "Diseño de métricas preventivas orientadas a reducir pérdidas operativas.", "url": "https://www.iso.org/iso-31000-risk-management.html" }
-      ]
+      "items": []
     },
     {
       "id": "res-bcp",
@@ -139,7 +171,11 @@
       "accent": "purple",
       "description": "Resiliencia operacional empresarial: BIA, BCP, DRP y pruebas en sitio alterno bajo ISO 22301 y NRP-24.",
       "items": [
-        { "name": "Ciclo BIA -> BCP -> DRP", "detail": "Alineación de tiempos de recuperación (RTO/RPO) con procesos críticos.", "url": "https://www.iso.org/standard/75106.html" }
+        {
+          "name": "Ciclo BIA -> BCP -> DRP",
+          "detail": "Alineación de tiempos de recuperación (RTO/RPO) con procesos críticos.",
+          "url": "https://www.iso.org/standard/75106.html"
+        }
       ]
     }
   ],
@@ -184,14 +220,46 @@
     }
   ],
   "certifications": [
-    { "name": "Máster en Dirección de Ciberseguridad", "org": "Universidad Europea Miguel de Cervantes", "year": "2023" },
-    { "name": "Diplomado Int. en Gobernanza, Riesgos e Inteligencia Artificial", "org": "Webcommservice (En curso: AIGPC™, ISO 42001, ISO 31000, AIRMPC™)", "year": "2026" },
-    { "name": "NIST Cybersecurity Framework 2.0 Certified Expert (CSFE)", "org": "CertJoin", "year": "2026" },
-    { "name": "Certificación en Tecnologías de Ciberseguridad", "org": "Tecnológico de Monterrey", "year": "2025" },
-    { "name": "Ethical Hacking Professional Certification (CEHPC)", "org": "CertiProf", "year": "2024" },
-    { "name": "ISO 22301 Business Continuity Management Foundation", "org": "CertiProf", "year": "2022" },
-    { "name": "Governance and Risk Manager ISO 31000", "org": "European Register of Certificated Auditors", "year": "2018" },
-    { "name": "Cyber and Information Security Management", "org": "House of Training Luxembourg", "year": "2018" }
+    {
+      "name": "Máster en Dirección de Ciberseguridad",
+      "org": "Universidad Europea Miguel de Cervantes",
+      "year": "2023"
+    },
+    {
+      "name": "Diplomado Int. en Gobernanza, Riesgos e Inteligencia Artificial",
+      "org": "Webcommservice ( AIGPC™, ISO 42001, ISO 31000, AIRMPC™)",
+      "year": "2026"
+    },
+    {
+      "name": "NIST Cybersecurity Framework 2.0 Certified Expert (CSFE)",
+      "org": "CertJoin",
+      "year": "2026"
+    },
+    {
+      "name": "Certificación en Tecnologías de Ciberseguridad",
+      "org": "Tecnológico de Monterrey",
+      "year": "2025"
+    },
+    {
+      "name": "Ethical Hacking Professional Certification (CEHPC)",
+      "org": "CertiProf",
+      "year": "2024"
+    },
+    {
+      "name": "ISO 22301 Business Continuity Management Foundation",
+      "org": "CertiProf",
+      "year": "2022"
+    },
+    {
+      "name": "Governance and Risk Manager ISO 31000",
+      "org": "European Register of Certificated Auditors",
+      "year": "2018"
+    },
+    {
+      "name": "Cyber and Information Security Management",
+      "org": "House of Training Luxembourg",
+      "year": "2018"
+    }
   ],
   "conferences": [
     "V Congreso de Seguridad Digital y Ciberinteligencia \"C1b3rWall\" – Policía Nacional de España, Ávila (2025)",
